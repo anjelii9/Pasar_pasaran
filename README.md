@@ -61,10 +61,10 @@ Tambahkan dokumentasi tampilan aplikasi pada bagian ini, seperti:
 <img width="1897" height="897" alt="image" src="https://github.com/user-attachments/assets/d486da01-0691-44db-b920-08abf104cfe7" />
 <img width="1897" height="792" alt="image" src="https://github.com/user-attachments/assets/6c5429d6-0500-4794-a47e-cb8b06995ae9" />
 <img width="1895" height="592" alt="image" src="https://github.com/user-attachments/assets/628f6a28-a845-4ead-ac46-297ee7e8ee07" />
-<img width="977" height="841" alt="image" src="https://github.com/user-attachments/assets/ff0722eb-1ea7-4134-b31f-5f53306e8f98" />
 
 
 **- Email persetujuan pendaftaran**
+<img width="977" height="841" alt="image" src="https://github.com/user-attachments/assets/ff0722eb-1ea7-4134-b31f-5f53306e8f98" />
 <img width="992" height="836" alt="image" src="https://github.com/user-attachments/assets/3131b423-39ac-4d84-b39a-e3e7afaa5782" />
 <img width="992" height="836" alt="image" src="https://github.com/user-attachments/assets/44431db8-09a4-4758-b8de-0e74cf48dce9" />
 
