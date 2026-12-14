@@ -21,6 +21,13 @@ Tambahkan dokumentasi tampilan aplikasi pada bagian ini, seperti:
 **- Halaman utama / Landing Page**
 
   <img width="1902" height="910" alt="image" src="https://github.com/user-attachments/assets/0c7c480f-66b1-46cb-b33a-96c47b065fff" />
+  <img width="1901" height="841" alt="image" src="https://github.com/user-attachments/assets/87e1ea12-1736-4d94-ac7a-815127b88c84" />
+  <img width="1897" height="440" alt="image" src="https://github.com/user-attachments/assets/0ad2839d-0a52-4af8-b581-3d4d0811422c" />
+  <img width="1896" height="590" alt="image" src="https://github.com/user-attachments/assets/98d1a54e-8e08-4388-ae9a-d2dee538f9ff" />
+  <img width="1896" height="732" alt="image" src="https://github.com/user-attachments/assets/57fd021c-7b9c-4095-955d-aff2074d97df" />
+  <img width="1900" height="831" alt="image" src="https://github.com/user-attachments/assets/d8918c36-2dab-4c65-9ace-903da1260993" />
+  <img width="1897" height="303" alt="image" src="https://github.com/user-attachments/assets/9cec4558-1bcb-4b4a-a02c-e1330800f08f" />
+
 
 **- Formulir pendaftaran tenant**
 
@@ -30,10 +37,12 @@ Tambahkan dokumentasi tampilan aplikasi pada bagian ini, seperti:
   <img width="1897" height="742" alt="image" src="https://github.com/user-attachments/assets/f38e17d4-6a9a-47c8-a4ff-efb747960974" />
   <img width="1897" height="527" alt="image" src="https://github.com/user-attachments/assets/1406622d-d9d7-42bf-9cd2-a30afb28b8a6" />
 
+
 **- Halaman login dan registrasi**
 
 <img width="1900" height="911" alt="image" src="https://github.com/user-attachments/assets/036e74fa-2172-4fed-a0cd-5df045418810" />
 <img width="1902" height="692" alt="image" src="https://github.com/user-attachments/assets/830a6112-598f-464a-a42e-c90949f41a3d" />
+
 
 **- Dashboard tenant**
 
@@ -41,9 +50,11 @@ Tambahkan dokumentasi tampilan aplikasi pada bagian ini, seperti:
 <img width="1901" height="848" alt="image" src="https://github.com/user-attachments/assets/508b112d-e495-44a2-a6e4-cabaf3c1384b" />
 <img width="1896" height="721" alt="image" src="https://github.com/user-attachments/assets/7875206e-cb21-430c-bd86-91760f1453a5" />
 
+
 **- Dashboard admin**
 
 <img width="1896" height="913" alt="image" src="https://github.com/user-attachments/assets/258e4d36-f201-447c-a349-43775950c990" />
+
 
 **- Pengaturan event**
 
@@ -51,6 +62,7 @@ Tambahkan dokumentasi tampilan aplikasi pada bagian ini, seperti:
 <img width="1897" height="792" alt="image" src="https://github.com/user-attachments/assets/6c5429d6-0500-4794-a47e-cb8b06995ae9" />
 <img width="1895" height="592" alt="image" src="https://github.com/user-attachments/assets/628f6a28-a845-4ead-ac46-297ee7e8ee07" />
 <img width="977" height="841" alt="image" src="https://github.com/user-attachments/assets/ff0722eb-1ea7-4134-b31f-5f53306e8f98" />
+
 
 **- Email persetujuan pendaftaran**
 <img width="992" height="836" alt="image" src="https://github.com/user-attachments/assets/3131b423-39ac-4d84-b39a-e3e7afaa5782" />
