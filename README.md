@@ -284,12 +284,15 @@ Database menggunakan 8 tabel utama:
 - Menunggu Verifikasi — Bukti pembayaran sudah diunggah dan menunggu pemeriksaan.
 - Lunas — Pembayaran telah diverifikasi oleh panitia.
 
+## Penggunaan AI
+
+Saya memakai Claude untuk membantu menulis kode (PHP, JavaScript, CSS). Kontribusi saya: merancang alur web dan logika sistem pendaftaran tenant, menentukan tampilan dan desain (tema, layout, logo, hero), memastikan tampilan responsif di HP dan laptop, menguji hasilnya, serta memilih fitur dan keputusan teknis yang dibahas di bagian "Satu keputusan teknis". Kode yang dihasilkan AI saya baca, uji, dan pahami sebelum dikumpulkan.
+
 ## Catatan
 
 - Informasi event, biaya booth, rekening, jadwal, dan peraturan dapat disesuaikan melalui panel admin.
 - Jadwal dan peraturan awal yang tersedia di database merupakan data contoh.
 - File `config.php` tidak disertakan dalam repository karena berisi konfigurasi database, kredensial admin, dan SMTP. Gunakan `config_example.php` sebagai template.
-- Jangan mengunggah password, App Password Gmail, atau informasi rahasia lainnya ke repository publik.
 - Untuk menjalankan aplikasi secara lokal, gunakan Apache/Laragon agar perlindungan `.htaccess` pada folder berkas privat berjalan dengan baik.
 
 ## Portofolio Lengkap
