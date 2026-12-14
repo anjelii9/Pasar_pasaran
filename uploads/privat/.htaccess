@@ -1,0 +1,9 @@
+# Berkas pribadi (foto produk, dokumen, bukti bayar) TIDAK boleh dibuka langsung lewat URL.
+# Hanya bisa dilihat lewat berkas.php (wajib login sebagai pemilik atau admin).
+<IfModule mod_authz_core.c>
+    Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+</IfModule>

@@ -1,0 +1,12 @@
+# Foto landing page (background hero dan galeri) boleh dibuka publik,
+# tetapi script apa pun di folder ini tidak boleh dijalankan.
+Options -ExecCGI -Indexes
+<FilesMatch "\.(php|phtml|phar|php[0-9])$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>

@@ -1,0 +1,7 @@
+config.php
+*.log
+.DS_Store
+uploads/privat/*
+uploads/publik/*
+!uploads/privat/.htaccess
+!uploads/publik/.htaccess
